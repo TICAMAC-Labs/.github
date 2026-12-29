@@ -23,7 +23,7 @@ Technologie · Innovation · Formation · Transformation numérique
 
 **TICAMAC** signifie **Technological Innovation Center for Africa**.
 
-**TICAMAC Group** est un groupe technologique d'origine camerounaise dont l'ambition est de développer un écosystème intégré de solutions numériques, de formation, de recherche appliquée et de services technologiques.
+**TICAMAC Group SARL** est un groupe technologique d'origine camerounaise dont l'ambition est de développer un écosystème intégré de solutions numériques, de formation, de recherche appliquée et de services technologiques.
 
 Cette organisation GitHub, **TICAMAC-Labs**, constitue un espace de travail de son écosystème d'ingénierie : architecture logicielle, expérimentation, conception de produits, documentation technique et collaboration sur les projets autorisés.
 
@@ -86,7 +86,7 @@ Les contributions, partenariats techniques et publications sont organisés dans 
 
 **TICAMAC** stands for **Technological Innovation Center for Africa**. Our signature is **BUILDING A SMARTER TOMORROW**.
 
-**TICAMAC Group** is a Cameroon-rooted technology group developing an integrated ecosystem spanning software engineering, digital skills, applied innovation, infrastructure and technology-enabled services.
+**TICAMAC Group SARL** is a Cameroon-rooted technology group developing an integrated ecosystem spanning software engineering, digital skills, applied innovation, infrastructure and technology-enabled services.
 
 **TICAMAC-Labs** is a collaborative engineering and experimentation space within this ecosystem. We focus on practical use cases, secure and maintainable systems, accessible technology and long-term local capacity building.
 
